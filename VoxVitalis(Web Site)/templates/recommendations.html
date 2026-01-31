@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommendations - NeuroVoice AI</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        .recommendation-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+        }
+
+        .rec-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            transition: all 0.3s;
+        }
+
+        .rec-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .rec-card h3 {
+            color: var(--primary);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .rec-card p {
+            color: #dfe6e9;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .rec-card ul {
+            list-style: none;
+            padding-left: 20px;
+        }
+
+        .rec-card ul li {
+            position: relative;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            color: #b2bec3;
+        }
+
+        .rec-card ul li::before {
+            content: '•';
+            color: var(--secondary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        .hero-rec {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hero-rec h2 {
+            font-size: 2.2rem;
+            background: linear-gradient(to right, #fff, #74b9ff);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .disclaimer {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-align: center;
+            margin-top: 50px;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Header used for Logo consistecy -->
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-brain-circuit"></i>
+                <h1>NeuroVoice AI</h1>
+            </div>
+        </header>
+
+        <main class="glass-dashboard">
+            <div class="panel recommendation-container">
+                <a href="/" class="back-btn"><i class="fa-solid fa-arrow-left"></i> Back to Analysis</a>
+
+                <div class="hero-rec">
+                    <h2>Personalized Recommendations</h2>
+                    <p class="subtitle">Based on Neurological Speech Patterns</p>
+                </div>
+
+                <div class="rec-card">
+                    <h3><i class="fa-solid fa-notes-medical"></i> Clinical Guidance</h3>
+                    <p>Based on the analysis, we recommend consulting with a neurological specialist if "Potential
+                        Signs" were detected. Early diagnosis is key to managing cognitive health.</p>
+                    <ul>
+                        <li>Schedule a consultation with a neurologist.</li>
+                        <li>Bring this report (downloadable PDF) to your appointment.</li>
+                    </ul>
+                </div>
+
+                <div class="rec-card">
+                    <h3><i class="fa-solid fa-brain"></i> Cognitive Exercises</h3>
+                    <p>Keeping the brain active is crucial for maintaining cognitive reserve. Consider incorporating
+                        these activities into your daily routine:</p>
+                    <ul>
+                        <li><strong>Learn a new skill:</strong> A language, instrument, or hobby.</li>
+                        <li><strong>Puzzles & Games:</strong> Crosswords, Sudoku, or memory games.</li>
+                        <li><strong>Social Interaction:</strong> Regular conversation stimulates multiple brain areas.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rec-card">
+                    <h3><i class="fa-solid fa-person-running"></i> Lifestyle Factors</h3>
+                    <p>General well-being directly impacts brain health:</p>
+                    <ul>
+                        <li><strong>Physical Exercise:</strong> 150 minutes of moderate activity per week.</li>
+                        <li><strong>Sleep Hygiene:</strong> 7-8 hours of quality sleep to clear metabolic waste from the
+                            brain.</li>
+                        <li><strong>Diet:</strong> A Mediterranean-style diet rich in omega-3s, antioxidants, and whole
+                            grains.</li>
+                    </ul>
+                </div>
+
+                <div class="disclaimer">
+                    <p><strong>Disclaimer:</strong> This tool is for screening purposes only and does not provide a
+                        medical diagnosis. Always consult a healthcare professional for medical advice.</p>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

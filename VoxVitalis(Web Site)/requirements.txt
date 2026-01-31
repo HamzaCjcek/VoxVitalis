@@ -1,0 +1,9 @@
+flask
+faster_whisper
+librosa
+onnxruntime
+numpy
+pandas
+seaborn
+matplotlib
+joblib
